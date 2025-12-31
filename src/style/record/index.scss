@@ -1,0 +1,122 @@
+@import '../../../src/uni';
+.item-box {
+  .item-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30rpx;
+    .item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 10rpx;
+      @extend .b-line-grey;
+      .left {
+        .l-t {
+          @extend .title;
+        }
+        .l-b {
+          margin-top: 25rpx;
+          font-size: $smaller-size;
+          color: $grey;
+        }
+      }
+      .right {
+        .r-t {
+          @extend .title;
+          font-size: $smaller-size;
+          font-weight: bold;
+          text-align: right;
+        }
+        .r-b {
+          margin-top: 25rpx;
+          font-size: $smaller-size;
+          color: $grey;
+        }
+      }
+    }
+  }
+}
+.title {
+  .turn-in {
+    color: $dark-green;
+  }
+  .turn-out {
+    color: $dark-red;
+  }
+  .income {
+    color: $yellow;
+  }
+  font-size: 24rpx;
+}
+
+.tab-box {
+  //background-color: #FDFDFD;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 39rpx;
+  background-image: url('src/static/img/bg/record-tab-bg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-top-left-radius: 30rpx;
+  border-top-right-radius: 30rpx;
+  //border-bottom: #F3F3F3 2rpx solid;
+  .tab-item {
+    position: relative;
+    height: 56rpx;
+    padding-top: 30rpx;
+    font-size: 22rpx;
+    color: #9fa4a0;
+    &.active {
+      font-weight: bold;
+      color: $dark-green;
+    }
+    &.active::before {
+      position: absolute;
+      bottom: 0rpx;
+      left: 50%;
+      width: 32rpx;
+      height: 8rpx;
+      content: '';
+      background: #00807d;
+      border-radius: 4rpx;
+      transform: translate(-50%);
+    }
+  }
+}
+.green-active-line {
+}
+.ipt-box {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 71rpx;
+  margin-top: 31rpx;
+  margin-bottom: 31rpx;
+  font-size: 24rpx;
+  .confirm {
+    align-items: center;
+    width: 183rpx;
+    line-height: 65rpx;
+    color: white;
+    text-align: center;
+    background: #0ea38c;
+    border-radius: 32rpx;
+  }
+
+  .inner {
+    display: flex;
+    align-items: center;
+    width: 90%;
+    padding-left: 37rpx;
+    line-height: 71rpx;
+    vertical-align: center;
+    background: white;
+    background-color: #f4f5f6;
+    border-radius: 35rpx;
+    .r-action {
+      position: absolute;
+      right: 45rpx;
+    }
+  }
+}

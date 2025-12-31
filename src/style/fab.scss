@@ -1,0 +1,166 @@
+.fab {
+  &::before {
+    background-image: url("@/static/img/bg/fab-bg.png");
+    background-size: cover;
+    width: 127rpx;
+    height: 127rpx;
+    content: '进行中';
+    font-size: 20rpx;
+    color: #292929;
+    line-height: 180rpx;
+    position: absolute;
+    top: -7rpx;
+    text-align: center;
+    z-index: 999999;
+    left: -7rpx;
+    font-weight: bold;
+  }
+  &::after {
+    color: white;
+    position: absolute;
+    top: 8rpx;
+    z-index: 99999999;
+    right: 7rpx;
+    font-weight: bold;
+    font-size: 20rpx;
+    width: 26rpx;
+    height: 26rpx;
+    line-height: 26rpx;
+    background: #E8503A;
+    border-radius: 50%;
+    text-align: center;
+  }
+  &.i1 {
+    &::after {
+      content: '1';
+    }
+  }
+  &.i2 {
+    &::after {
+      content: '2';
+    }
+  }
+  &.i3 {
+    &::after {
+      content: '3';
+    }
+  }
+  &.i4 {
+    &::after {
+      content: '4';
+    }
+  }
+  &.i5 {
+    &::after {
+      content: '5';
+    }
+  }
+  &.i6 {
+    &::after {
+      content: '6';
+    }
+  }
+  &.i7 {
+    &::after {
+      content: '7';
+    }
+  }
+  &.i8 {
+    &::after {
+      content: '8';
+    }
+  }
+  &.i9 {
+    &::after {
+      content: '9';
+    }
+  }
+}
+.fab-content {
+  background-image: url("@/static/img/bg/fab-modal-bg.png");
+  background-size: cover;
+  border-radius: 20rpx;
+  box-sizing: border-box;
+  padding-top: 57rpx;
+  .fab-tab {
+    display: flex;
+    justify-content: space-evenly;
+
+  }
+  .fab-title {
+    font-weight: bold;
+    font-size: 36rpx;
+    color: #000000;
+    line-height: 26rpx;
+    position: relative;
+    margin-bottom: 48rpx;
+    &.active {
+      @extend .green-b-line;
+      &::before {
+        bottom: -30rpx!important;
+      }
+    }
+  }
+  .fab-main {
+    padding-bottom: 20rpx;
+    .main-item {
+      padding: 0 30rpx;
+      margin-top: 20rpx;
+      .inner {
+        background: #FFFFFF;
+        border-radius: 12rpx;
+        padding: 30rpx;
+        display: flex;
+        justify-content: space-between;
+        .sub-title {
+          font-size: 24rpx;
+          color: #9FA4A0;
+          line-height: 26rpx;
+          margin-right: 18rpx;
+        }
+        .sub-content {
+          font-weight: 400;
+          font-size: 24rpx;
+          color: #333333;
+          line-height: 26rpx;
+        }
+        .i-left {
+          display: flex;
+          flex-direction: column;
+
+        }
+        .i-right {
+          display: flex;
+        }
+        .i-item {
+          display: flex;
+          &:first-child {
+            margin-bottom: 28rpx;
+          }
+          .num {
+            font-weight: bold;
+            font-size: 28rpx;
+            color: #00807D;
+            line-height: 26rpx;
+            margin-right: 9rpx;
+          }
+          .count-num {
+            font-size: 24rpx;
+            color: #E8503A;
+            line-height: 26rpx;
+            width: 100%;
+            text-align: right;
+          }
+          .unit {
+            line-height: 30rpx!important;
+            margin-right: 35rpx;
+          }
+        }
+      }
+    }
+  }
+}
+.fab-main, .content-scroll {
+  height: 1050rpx;
+  box-sizing: border-box;
+}

@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c10e5927-bd03-45a9-88f8-d5b5fc951367" name="Changes" comment="更换域名">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+        <option value="Vue Composition API Component" />
+        <option value="HTML File" />
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PUSH_AUTO_UPDATE" value="true" />
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--follow-tags" />
+        <option name="title" value="Current Branch" />
+      </GitPushTagMode>
+    </option>
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2loz6c1fbuo6MDNNETzCAc4Noap" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="openDirectoriesWithSingleClick" value="true" />
+    <option name="showExcludedFiles" value="false" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Node.js.scratch_1.js.executor": "Run",
+    "Node.js.test.js.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "E:/project/shop_UNI (2)",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "pnpm",
+    "npm.build.executor": "Run",
+    "npm.build:app-pro.executor": "Run",
+    "npm.build:app-test.executor": "Run",
+    "npm.dev-test.executor": "Run",
+    "npm.dev:h5.executor": "Run",
+    "npm.dev:h5:test.executor": "Run",
+    "npm.pro.executor": "Run",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "ts.external.directory.path": "E:\\project\\wallet_UNI\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "JavaScript",
+      "ECMA Script Level 4"
+    ],
+    "vue.recent.templates": [
+      "Vue Composition API Component"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\project\wallet_UNI\src\static\img\bg" />
+      <recent name="E:\project\wallet_UNI" />
+      <recent name="E:\project\wallet_UNI_\src\static\img" />
+      <recent name="E:\project\wallet_UNI_\src\static\img\bg" />
+      <recent name="E:\project\wallet_UNI_\src\static\img\icon" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\project\_wallet_UNI\src\data\enums" />
+      <recent name="E:\project\wallet_uni_muilti_pay\src\pages\transactionProcess" />
+      <recent name="E:\project\wallet_UNI\src\pages\workbench" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.pro">
+    <configuration name="test.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$APPLICATION_CONFIG_DIR$/scratches/test.js" working-dir="$PROJECT_DIR$">
+      <method v="2" />
+    </configuration>
+    <configuration name="build:app-pro" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build:app-pro" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="build:app-test" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build:app-test" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="dev-test" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev-test" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="pro" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="pro" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.pro" />
+        <item itemvalue="npm.dev-test" />
+        <item itemvalue="npm.build:app-test" />
+        <item itemvalue="npm.build:app-pro" />
+        <item itemvalue="Node.js.test.js" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-e768b9ed790e-JavaScript-WS-243.21565.180" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c10e5927-bd03-45a9-88f8-d5b5fc951367" name="Changes" comment="" />
+      <created>1725861043034</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1725861043034</updated>
+      <workItem from="1725861044292" duration="452000" />
+      <workItem from="1725861613066" duration="4095000" />
+      <workItem from="1725865768068" duration="1132000" />
+      <workItem from="1725867375548" duration="20873000" />
+      <workItem from="1725946970170" duration="99957000" />
+      <workItem from="1726219329503" duration="2197000" />
+      <workItem from="1726222408892" duration="4002000" />
+      <workItem from="1726276561419" duration="23618000" />
+      <workItem from="1726307248763" duration="53421000" />
+      <workItem from="1726648830965" duration="16778000" />
+      <workItem from="1727063982304" duration="19384000" />
+      <workItem from="1727142714249" duration="56572000" />
+      <workItem from="1728020195283" duration="33947000" />
+      <workItem from="1728617987575" duration="5624000" />
+      <workItem from="1728724992822" duration="603000" />
+      <workItem from="1728874410799" duration="8815000" />
+      <workItem from="1729214520734" duration="71840000" />
+      <workItem from="1729749656882" duration="50560000" />
+      <workItem from="1729922641134" duration="32631000" />
+      <workItem from="1730189829620" duration="515000" />
+      <workItem from="1730192815872" duration="38258000" />
+      <workItem from="1730439925957" duration="15101000" />
+      <workItem from="1730706858986" duration="108000" />
+      <workItem from="1730706977173" duration="10751000" />
+      <workItem from="1731555549523" duration="6873000" />
+      <workItem from="1731569778337" duration="2617000" />
+      <workItem from="1731573981774" duration="748000" />
+      <workItem from="1731575028934" duration="416000" />
+      <workItem from="1731579219290" duration="2422000" />
+      <workItem from="1731635308908" duration="17342000" />
+      <workItem from="1732156073668" duration="3145000" />
+      <workItem from="1732179419146" duration="3534000" />
+      <workItem from="1732197361977" duration="16738000" />
+      <workItem from="1732505061761" duration="33006000" />
+      <workItem from="1732848919902" duration="1012000" />
+      <workItem from="1732849983843" duration="2354000" />
+      <workItem from="1732862667570" duration="6607000" />
+      <workItem from="1733104872219" duration="74000" />
+      <workItem from="1733104996166" duration="6385000" />
+    </task>
+    <task id="LOCAL-00001" summary="init">
+      <option name="closed" value="true" />
+      <created>1725865095624</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1725865095624</updated>
+    </task>
+    <task id="LOCAL-00002" summary="init">
+      <option name="closed" value="true" />
+      <created>1725866372187</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1725866372187</updated>
+    </task>
+    <task id="LOCAL-00003" summary="增加收款方式 - 测试">
+      <option name="closed" value="true" />
+      <created>1726139782602</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1726139782602</updated>
+    </task>
+    <task id="LOCAL-00004" summary="进行中提醒">
+      <option name="closed" value="true" />
+      <created>1726624697865</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1726624697865</updated>
+    </task>
+    <task id="LOCAL-00005" summary="正式服环境">
+      <option name="closed" value="true" />
+      <created>1726709337322</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1726709337322</updated>
+    </task>
+    <task id="LOCAL-00006" summary="服务商质押金">
+      <option name="closed" value="true" />
+      <created>1727315884678</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1727315884678</updated>
+    </task>
+    <task id="LOCAL-00007" summary="更换域名">
+      <option name="closed" value="true" />
+      <created>1732584480017</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1732584480017</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="dev" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="init" />
+    <MESSAGE value="增加收款方式 - 测试" />
+    <MESSAGE value="进行中提醒" />
+    <MESSAGE value="正式服环境" />
+    <MESSAGE value="服务商质押金" />
+    <MESSAGE value="更换域名" />
+    <option name="LAST_COMMIT_MESSAGE" value="更换域名" />
+  </component>
+</project>

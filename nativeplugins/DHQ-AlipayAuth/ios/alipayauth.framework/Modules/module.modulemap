@@ -1,0 +1,6 @@
+framework module alipayauth {
+  umbrella header "alipayauth.h"
+
+  export *
+  module * { export * }
+}

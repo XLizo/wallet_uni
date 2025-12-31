@@ -1,0 +1,50 @@
+@import '../../../src/uni';
+.ipt-item {
+  @extend .b-line-grey;
+  padding: $line-margin;
+  font-size: $small-size;
+  .r-box {
+    @extend .vertical-center;
+    color: $dark-green;
+  }
+}
+.green-line {
+  width: 2rpx;
+  height: 20rpx;
+  background-color: $btn-green;
+}
+.label {
+  @extend .text-middle-size;
+  position: relative;
+  left: 13rpx;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+}
+.outer-p {
+  position: relative;
+  padding: $outer-margin;
+  @extend .global-col-center;
+}
+
+.text-middle-size {
+  font-size: $middle-size;
+}
+.vertical-center {
+  display: flex;
+  align-items: center;
+}
+.global-col-center {
+  top: 50%;
+  transform: translate(0, -50%);
+}
+.btn-green {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 86rpx;
+  font-size: 32rpx;
+  color: white;
+  background: linear-gradient(90deg, #09aa8c, #00807d);
+  border-radius: 44rpx;
+}

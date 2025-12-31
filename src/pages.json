@@ -1,0 +1,474 @@
+{
+  "globalStyle": {
+    "navigationStyle": "default",
+    "navigationBarTitleText": "unibest",
+    "navigationBarBackgroundColor": "#f8f8f8",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFFFFF"
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^wd-(.*)": "wot-design-uni/components/wd-$1/wd-$1.vue",
+      "^(?!z-paging-refresh|z-paging-load-more)z-paging(.*)": "z-paging/components/z-paging$1/z-paging$1.vue"
+    }
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#999999",
+    "selectedColor": "#018d71",
+    "backgroundColor": "#fff",
+    "borderStyle": "black",
+    "height": "50px",
+    "fontSize": "10px",
+    "iconWidth": "24px",
+    "spacing": "3px",
+    "list": [
+      {
+        "iconPath": "static/tabbar/wallet.png",
+        "selectedIconPath": "static/tabbar/wallet_active.png",
+        "pagePath": "pages/wallet/index",
+        "text": "钱包",
+        "iconType": "local"
+      },
+      {
+        "iconPath": "static/tabbar/exchangeCenter.png",
+        "selectedIconPath": "static/tabbar/exchangeCenter_active.png",
+        "pagePath": "pages/exchangeCenter/index",
+        "text": "交换中心",
+        "iconType": "local"
+      },
+      {
+        "iconPath": "static/tabbar/workbench.png",
+        "selectedIconPath": "static/tabbar/workbench_active.png",
+        "pagePath": "pages/workbench/index",
+        "text": "工作台",
+        "iconType": "local"
+      },
+      {
+        "iconPath": "static/tabbar/mine.png",
+        "selectedIconPath": "static/tabbar/mine_active.png",
+        "pagePath": "pages/userCenter/index",
+        "text": "个人中心",
+        "iconType": "local"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "path": "pages/wallet/index",
+      "type": "home",
+      "layout": "tabbar",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "钱包"
+      }
+    },
+    {
+      "path": "pages/customH5/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "绑定教程"
+      }
+    },
+    {
+      "path": "pages/detail/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "账户详情"
+      }
+    },
+    {
+      "path": "pages/exchangeCenter/index",
+      "type": "page",
+      "layout": "tabbar",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "交换中心",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/exchangeCenter1/index",
+      "type": "page",
+      "layout": "tabbar",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "交换中心",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/game/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "游戏"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "登录",
+        "app-plus": {
+          "bounce": "none",
+          "animationType": "none",
+          "animationDuration": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/order/index",
+      "type": "page",
+      "layout": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "订单详情"
+      }
+    },
+    {
+      "path": "pages/record/index",
+      "type": "page",
+      "layout": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "记录"
+      }
+    },
+    {
+      "path": "pages/testForm/index",
+      "type": "page",
+      "style": {}
+    },
+    {
+      "path": "pages/transactionProcess/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "兑入兑出"
+      }
+    },
+    {
+      "path": "pages/transactionProcess1/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "兑入兑出"
+      }
+    },
+    {
+      "path": "pages/userCenter/index",
+      "type": "page",
+      "layout": "tabbar",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "个人中心"
+      }
+    },
+    {
+      "path": "pages/workbench/index",
+      "type": "page",
+      "layout": "tabbar",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "工作台"
+      }
+    },
+    {
+      "path": "pages/workbench/index1",
+      "type": "page",
+      "layout": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "工作台"
+      }
+    },
+    {
+      "path": "pages/record/toTransfer/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "划转"
+      }
+    },
+    {
+      "path": "pages/transactionProcess/inTransaction/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "交易流程"
+      }
+    },
+    {
+      "path": "pages/transactionProcess/selectPay/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "选择收款方式"
+      }
+    },
+    {
+      "path": "pages/transactionProcess1/inTransaction/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "交易流程"
+      }
+    },
+    {
+      "path": "pages/userCenter/aboutUs/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "关于我们"
+      }
+    },
+    {
+      "path": "pages/userCenter/changeAvatar/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "修改头像"
+      }
+    },
+    {
+      "path": "pages/userCenter/changeInfoName/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "修改昵称"
+      }
+    },
+    {
+      "path": "pages/userCenter/changeInfoName1/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "修改昵称"
+      }
+    },
+    {
+      "path": "pages/userCenter/changeSafe/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "安全密码"
+      }
+    },
+    {
+      "path": "pages/userCenter/checkSetting/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "绑定动态验证"
+      }
+    },
+    {
+      "path": "pages/userCenter/mangePay/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "选择收款方式"
+      }
+    },
+    {
+      "path": "pages/userCenter/notice/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "系统消息"
+      }
+    },
+    {
+      "path": "pages/userCenter/officialAnnouncement/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "公告列表"
+      }
+    },
+    {
+      "path": "pages/userCenter/privacy/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "隐私协议"
+      }
+    },
+    {
+      "path": "pages/userCenter/setWallet/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "钱包设置"
+      }
+    },
+    {
+      "path": "pages/userCenter/userInfo/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "隐私协议"
+      }
+    },
+    {
+      "path": "pages/workbench/contributionLog/index",
+      "type": "page",
+      "layout": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "记录"
+      }
+    },
+    {
+      "path": "pages/workbench/deal/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "服务商入驻协议"
+      }
+    },
+    {
+      "path": "pages/workbench/exit/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "申请入驻"
+      }
+    },
+    {
+      "path": "pages/workbench/freezeDetail/index",
+      "type": "page",
+      "layout": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "记录"
+      }
+    },
+    {
+      "path": "pages/workbench/hangUp/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "挂单"
+      }
+    },
+    {
+      "path": "pages/workbench/hangUp1/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "挂单"
+      }
+    },
+    {
+      "path": "pages/workbench/hangUp3/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "挂单"
+      }
+    },
+    {
+      "path": "pages/workbench/hangUpDetail/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "挂单详情"
+      }
+    },
+    {
+      "path": "pages/workbench/presidentList/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "会长列表"
+      }
+    },
+    {
+      "path": "pages/workbench/serviceList/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "服务商列表"
+      }
+    },
+    {
+      "path": "pages/workbench/toApply/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "申请入驻"
+      }
+    },
+    {
+      "path": "pages/workbench/toApply/index1",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "申请入驻"
+      }
+    },
+    {
+      "path": "pages/workbench/toApply1/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "申请入驻"
+      }
+    },
+    {
+      "path": "pages/workbench/toApply2/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "申请入驻"
+      }
+    },
+    {
+      "path": "pages/workbench/toApplyOld/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "申请入驻"
+      }
+    },
+    {
+      "path": "pages/userCenter/mangePay/addPay/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "添加收款方式"
+      }
+    },
+    {
+      "path": "pages/userCenter/mangePay/_addPay/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "添加收款方式"
+      }
+    },
+    {
+      "path": "uni_modules/uni-upgrade-center-app/pages/upgrade-popup",
+      "type": "page",
+      "style": {
+        "disableScroll": true,
+        "app-plus": {
+          "backgroundColorTop": "transparent",
+          "background": "#fff",
+          "titleNView": false,
+          "scrollIndicator": "none",
+          "popGesture": "none",
+          "animationType": "fade-in",
+          "animationDuration": 200
+        }
+      }
+    }
+  ],
+  "subPackages": []
+}

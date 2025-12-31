@@ -1,0 +1,49 @@
+{
+	"name": "【免费开源】支付宝，授权，授权登录，支持 iOS && Android",
+	"id": "DHQ-AlipayAuth",
+	"version": "1.0.0",
+	"description": "APP支付宝授权登录获取auth_code",
+	"_dp_type": "nativeplugin",
+	"_dp_nativeplugin": {
+		"android": {
+			"plugins": [{
+				"type": "module",
+				"name": "DHQ-AlipayAuth",
+				"class": "com.testapp2.alipayauth.AlipayAuth"
+			}],
+			"hooksClass": "",
+			"integrateType": "aar",
+			"compileOptions": {
+				"sourceCompatibility": "1.8",
+				"targetCompatibility": "1.8"
+			},
+			"dependencies": [],
+
+			"abis": [
+				"armeabi-v7a",
+				"arm64-v8a",
+				"x86"
+			],
+			"minSdkVersion": "21",
+			"useAndroidX": true
+		},
+		"ios": {
+		    "plugins": [
+		        {
+		            "type": "module",
+		            "name": "DHQ-AlipayAuth",
+		            "class": "AlipayAuth"
+		        }
+		    ],
+		    "integrateType": "framework",
+			"hooksClass": "AlipayAuthProxy",
+		    "frameworks": [
+		    ],
+		    "deploymentTarget": "9.0",
+		    "validArchitectures": [
+		         "arm64"
+		    ]
+		
+		}
+	}
+}
